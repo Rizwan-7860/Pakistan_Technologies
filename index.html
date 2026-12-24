@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Sign in to Fast Food SaaS by Pakistan Technologies."
+    />
+    <meta name="theme-color" content="#101b2d" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Cpath fill=%22%23f27b35%22 d=%22M8 32 20 7l12 25H8Z%22/%3E%3C/svg%3E"
+    />
+    <title>Sign in | Fast Food SaaS</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="brand-panel" aria-label="About Fast Food SaaS">
+        <a class="brand" href="#" aria-label="Pakistan Technologies home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M8 29.5 20 8l12 21.5H8Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M14 29.5 20 19l6 10.5M14 19h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-name">Pakistan <strong>Technologies</strong></span>
+        </a>
+
+        <div class="brand-content">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> BUILT FOR THE WAY YOU SERVE</span>
+          <h1>Your restaurant,<br />running <span>smarter.</span></h1>
+          <p>
+            One simple place to keep your team in sync and your service moving.
+            Welcome to a better way to run fast food.
+          </p>
+          <div class="feature-list" aria-label="Product highlights">
+            <div class="feature">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 13.5 9.2 18 20 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span>Designed for your whole team</span>
+            </div>
+            <div class="feature">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3.5 19 6v5.5c0 4.1-2.8 7.3-7 9-4.2-1.7-7-4.9-7-9V6l7-2.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span>Secure access, wherever you work</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="brand-footer">
+          <span class="footer-line"></span>
+          <span>Made for hospitality. Built for what’s next.</span>
+        </div>
+        <span class="decor decor-one" aria-hidden="true"></span>
+        <span class="decor decor-two" aria-hidden="true"></span>
+      </section>
+
+      <section class="login-panel" aria-labelledby="login-title">
+        <div class="mobile-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M8 29.5 20 8l12 21.5H8Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M14 29.5 20 19l6 10.5M14 19h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-name">Pakistan <strong>Technologies</strong></span>
+        </div>
+
+        <div class="login-card">
+          <div class="product-tag">
+            <span class="product-tag-dot"></span>
+            FAST FOOD SAAS
+          </div>
+          <h2 id="login-title">Welcome back</h2>
+          <p class="login-intro">Sign in to continue to your workspace.</p>
+
+          <form id="login-form">
+            <div class="field">
+              <label for="email">Email address</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="username"
+                placeholder="you@restaurant.com"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <div class="label-row">
+                <label for="password">Password</label>
+                <a class="text-link" href="#forgot-password" id="forgot-link">Forgot password?</a>
+              </div>
+              <div class="password-wrap">
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  autocomplete="current-password"
+                  placeholder="Enter your password"
+                  minlength="8"
+                  required
+                />
+                <button
+                  class="visibility-toggle"
+                  type="button"
+                  id="password-toggle"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                >
+                  <svg class="eye-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.7" />
+                    <circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-options">
+              <label class="remember-option" for="remember">
+                <input id="remember" name="remember" type="checkbox" />
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span>Remember me</span>
+              </label>
+            </div>
+
+            <button class="submit-button" type="submit">
+              <span>Sign in</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="security-note">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <rect x="4.25" y="8.5" width="11.5" height="8" rx="1.8" stroke="currentColor" stroke-width="1.5" />
+              <path d="M6.75 8.5V6a3.25 3.25 0 0 1 6.5 0v2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+            <span>No account data is sent until authentication is connected.</span>
+          </div>
+        </div>
+
+        <footer class="login-footer">
+          <span>© <span id="current-year"></span> Pakistan Technologies</span>
+          <span class="footer-separator" aria-hidden="true">·</span>
+          <span>Fast Food SaaS</span>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
